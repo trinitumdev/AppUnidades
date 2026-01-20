@@ -1,0 +1,21 @@
+{
+  "ExtendedData": {
+    "inputs": [
+      "https://data-credit.site/ws_servicioMail/service.asmx"
+    ],
+    "collectionTypes": [
+      "System.Array",
+      "System.Collections.Generic.Dictionary`2"
+    ],
+    "namespaceMappings": [
+      "*, servicioMail"
+    ],
+    "references": [
+      "System.Configuration.ConfigurationManager, {System.Configuration.ConfigurationManager, 10.0.1}",
+      "System.Diagnostics.EventLog, {System.Diagnostics.EventLog, 10.0.1}",
+      "System.Security.Cryptography.ProtectedData, {System.Security.Cryptography.ProtectedData, 10.0.1}"
+    ],
+    "targetFramework": "net8.0",
+    "typeReuseMode": "All"
+  }
+}
